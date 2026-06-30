@@ -1,0 +1,6 @@
+data/candidates.jsonl
+artifacts/candidate_index.faiss
+__pycache__/
+*.csv
+venv/
+.DS_Store
